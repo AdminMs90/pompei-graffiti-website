@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ancient Latin Graffiti</title>
+    <!-- Importing Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Using Inter font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Adding a subtle pattern background */
+        body {
+            background-color: #f3f4f6; /* A light gray background */
+            background-image: linear-gradient(45deg, #e5e7eb 25%, transparent 25%),
+                              linear-gradient(-45deg, #e5e7eb 25%, transparent 25%),
+                              linear-gradient(45deg, transparent 75%, #e5e7eb 75%),
+                              linear-gradient(-45deg, transparent 75%, #e5e7eb 75%);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <!-- Header Section -->
+        <header class="text-center mb-10 p-6 bg-white/90 backdrop-blur-sm rounded-xl shadow-lg">
+            <h1 class="text-4xl md:text-5xl font-bold text-red-800">Ancient Voices</h1>
+            <p class="text-xl text-gray-600 mt-2">Latin Graffiti and Their Modern Echoes</p>
+        </header>
+
+        <!-- Main content grid for graffiti cards -->
+        <!-- 
+          This content is now "static" (built directly into the HTML)
+          so that Tailwind CSS can style it on page load.
+        -->
+        <main id="graffiti-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            
+            <!-- Card 1 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Omnes furunculi rogant Vatiam aedilem"
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">All the petty thieves ask for Vatia as aedile.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"If Twitter existed in ancient Rome, this would've been trending: 'All the petty thieves ask for Vatia as aedile.'"</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Nos duo amici hic fuimus, Gaius et Aulus."
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">We two dear men, friends forever, were here. If you want to know our names, they are Gaius and Aulus.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"Long before selfies and hashtags, Gaius and Aulus left their mark—literally—on a wall in Pompeii: 'We two dear men, friends forever, were here.'"</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Mercator vinum optimum vendit in Via dell'Abbondanza."
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">A wine merchant sells excellent wine on the Street of Abundance.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"Pompeii's version of a street shoutout: 'Excellent wine sold here!'—because even ancient Romans knew good marketing."</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Deus omnia videt."
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">God sees all things.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"Just like today, people in ancient Pompeii lived with the belief that a higher power was always watching."</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Cave ne quid nimis credas."
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">Be careful not to trust too much.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"Ancient relationship advice carved in stone: 'Be careful not to trust too much.' Still hits harder than most tweets."</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Naevoleia Tyche amat suum maritum Epaphroditum."
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">Naevoleia Tyche loves her husband Epaphroditus.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"A rare voice of affection—this public declaration speaks not only of love, but of a woman's presence in the city's social memory."</p>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="bg-white shadow-xl rounded-lg overflow-hidden flex flex-col transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                <div class="p-6 flex-grow">
+                    <blockquote class="text-xl font-semibold text-gray-900 italic border-l-4 border-red-700 pl-4 mb-4">
+                        "Fortuna favet audaci."
+                    </blockquote>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Translation</h3>
+                        <p class="text-gray-700 mt-1">Fortune favors the bold.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 border-t border-gray-200">
+                    <h3 class="font-bold text-sm uppercase text-red-700 tracking-wider">Modern Take</h3>
+                    <p class="text-gray-800 mt-2 italic">"A timeless motto—boldness was admired, even in a city living under the shadow of a volcano."</p>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 text-gray-500">
+            <p>Data sourced from provided PDF documents.</p>
+        </footer>
+
+    </div>
+
+    <!-- 
+      We no longer need the <script> block at the bottom
+      to build the content, so it has been removed.
+    -->
+
+</body>
+</html>
+
